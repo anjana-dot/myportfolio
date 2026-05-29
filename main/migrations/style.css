@@ -1,0 +1,77 @@
+body{
+    margin: 0;
+    padding: 0;
+    background: #0f172a;
+    color: white;
+    font-family: Arial;
+}
+
+.hero{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero img{
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+}
+
+.hero h1{
+    margin-top: 20px;
+    font-size: 50px;
+}
+
+.hero p{
+    font-size: 22px;
+    color: lightgray;
+}
+.about{
+    padding: 80px;
+    text-align: center;
+}
+
+.about h2{
+    font-size: 40px;
+}
+.skills{
+    text-align: center;
+    padding: 80px;
+}
+
+.skill-box{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.skill-box h3{
+    background: #1e293b;
+    padding: 15px 25px;
+    border-radius: 10px;
+}
+.projects{
+    padding: 80px;
+    text-align: center;
+}
+
+.project-card{
+    background: #1e293b;
+    padding: 20px;
+    margin: 20px auto;
+    width: 300px;
+    border-radius: 10px;
+}
+.btn{
+    background: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 10px;
+}
